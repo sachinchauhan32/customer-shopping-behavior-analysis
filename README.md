@@ -120,4 +120,37 @@ Customer-Shopping-Behavior-Analysis/
 │   └── customer_shopping_behavior_dashboard.pbix
 │
 └── Images/
-    └── dashboard.png
+  └── dashboard.png
+```
+## How to Use
+Python
+
+Install the required Python libraries:
+
+pip install pandas
+
+Run the Python analysis script:
+
+python python/customer_shopping_behavior_analysis.py
+PostgreSQL
+Create a PostgreSQL database.
+Load the cleaned dataset.
+Open the SQL script located in the sql/ folder.
+Execute the queries to reproduce the business analysis.
+Power BI
+
+Open:
+
+powerbi/customer_shopping_behavior_dashboard.pbix
+
+If required, update the data source path/connection according to your local environment.
+
+Deliverables
+Python data preparation and analysis
+PostgreSQL business analysis
+Interactive Power BI dashboard
+Project report
+Raw dataset
+Conclusion
+
+This project demonstrates an end-to-end data analytics workflow, from raw data preparation and transformation to SQL-based business analysis and interactive Power BI visualization.
