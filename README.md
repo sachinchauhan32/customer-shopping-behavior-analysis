@@ -102,21 +102,21 @@ Based on the analysis:
 ## Project Structure
 
 ```text
-customer-shopping-behavior-analysis/
+Customer-Shopping-Behavior-Analysis/
 │
 ├── README.md
 ├── Customer_Shopping_Behavior_Report.pdf
 │
-├── data/
+├── Data/
 │   └── customer_shopping_behavior.csv
 │
-├── python/
+├── Python/
 │   └── customer_shopping_behavior_analysis.py
 │
-├── sql/
+├── SQL/
 │   └── customer_shopping_behavior_analysis.sql
 │
-├── powerbi/
+├── PowerBI/
 │   └── customer_shopping_behavior_dashboard.pbix
 │
 └── Images/
